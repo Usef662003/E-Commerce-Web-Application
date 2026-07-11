@@ -1,6 +1,6 @@
 import React from 'react'
-import img from "../../../../progect1/src/images/error.png"
-import { NavLink, useNavigate } from 'react-router-dom';
+import img from "../../images/error.png"
+import { NavLink} from 'react-router-dom';
 
 export default function NotFound() {
   return (
