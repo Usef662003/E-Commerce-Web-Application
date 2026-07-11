@@ -21,7 +21,6 @@ export default function CategorySlider() {
         slidesToShow: 6,
         slidesToScroll: 1,
         autoplay: true,
-        autoplaySpeed: 2000,
         arrows: false,
         autoplaySpeed: 1500,
         speed: 2000
