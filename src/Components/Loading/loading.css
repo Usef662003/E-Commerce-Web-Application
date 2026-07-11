@@ -1,0 +1,30 @@
+@keyframes ani {
+
+    0%,
+    50%,
+    100% {
+        transform: scale3d(1, 1, 0);
+    }
+
+    25% {
+        transform: scale3d(1, 1, 0.5);
+    }
+}
+
+.cube::before,
+.cube::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: #dcdcdc;
+}
+
+.cube::before {
+    transform: rotateX(90deg);
+    background: #a9a9a9;
+}
+
+.cube::after {
+    transform: rotateY(90deg);
+    background: #bbb;
+}
