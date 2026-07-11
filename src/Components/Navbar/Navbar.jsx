@@ -1,7 +1,7 @@
 import React, { useContext, useState, useRef, useEffect } from 'react';
 import img1 from '../../../src/images/freshcart-logo.svg';
 import { NavLink, useNavigate } from 'react-router-dom';
-import { userContext } from '../../Context/userContext';
+import { userContext } from '../../Context/UserContext';
 import { CardContext } from '../../Context/CartContext';
 
 export default function Navbar() {

@@ -4,7 +4,7 @@ import { useFormik } from 'formik'
 import * as Yup from 'yup';
 import axios from 'axios';
 import { NavLink, useNavigate } from 'react-router-dom';
-import { userContext } from '../../Context/userContext';
+import { userContext } from '../../Context/UserContext';
 
 export default function Register() {
 
